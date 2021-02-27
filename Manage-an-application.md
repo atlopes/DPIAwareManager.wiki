@@ -33,7 +33,7 @@ m.DPIManager.Manage(This)
 
 ### ...and the result:
 
-This first image shows the difference between a DPI-aware managed form, on the left, and a DPI-unware form that is managed by Windows, on the right, when being displayed in a High DPI monitor scaled to 150% (notice the difference in sharpness of text and graphics).
+This first image shows the difference between a DPI-aware managed form, on the left, and a DPI-unware form that is managed by Windows, on the right, when being displayed in a High DPI monitor scaled to 150% (notice the difference in sharpness of text and graphics - best viewed in original size).
 
 ![Aware vs. Unaware form](https://i.ibb.co/kGys4cZ/aware-vs-unaware.png)
 
