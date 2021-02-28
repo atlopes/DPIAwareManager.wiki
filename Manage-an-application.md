@@ -1,6 +1,6 @@
 ## Manage screen and forms in an existing application
 
-A main goal of the DPIAwareManager class is to be able to process forms and their controls as developers designed them. For most cases, a DPI-aware managed form does not need to change.
+A main goal of the DPIAwareManager class is to be able to process forms and their controls as developers designed them. For most cases, a regular VFP form does not need to change to become a DPI-aware managed form.
 
 ### Setup
 
