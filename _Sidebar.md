@@ -1,0 +1,3 @@
+- [Home](https://github.com/atlopes/DPIAwareManager/wiki)
+- [Manage applications](https://github.com/atlopes/DPIAwareManager/wiki/Manage-an-application)
+- [Add objects](https://github.com/atlopes/DPIAwareManager/wiki/Manage-added-objects)
