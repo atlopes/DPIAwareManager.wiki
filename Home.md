@@ -2,8 +2,8 @@
 
 Topics
 
-* Manage screen and forms in an existing application.
-* Manage objects added at runtime.
+* [Manage screen and forms in an existing application](https://github.com/atlopes/DPIAwareManager/wiki/Manage-an-application).
+* [Manage objects added at runtime](https://github.com/atlopes/DPIAwareManager/wiki/Manage-added-objects).
 * Optimize graphics for higher DPI monitors.
 * Make a control non-DPI-aware.
 * Specialized DPI-aware management.
