@@ -6,7 +6,7 @@ The manager must be notified that the control is added. Normally, this will be d
 
 The DPIAwareManager program file includes an example for a OptionGroup subclass that may be used as a template.
 
-```
+```foxpro
 * a template for DPI-aware classes
 DEFINE CLASS DPIAware_Optiongroup AS OptionGroup
 
@@ -33,7 +33,7 @@ When the control becomes visible for the first time, it uses the reference to th
 
 An example of adding managed controls at runtime is presented in the testing form:
 
-```
+```foxpro
 Thisform.AddObject("opgAdded", "DPIAware_OptionGroup")
 WITH Thisform.opgAdded AS DPIAware_OptionGroup
 	.ButtonCount = 2
@@ -45,4 +45,4 @@ WITH Thisform.opgAdded AS DPIAware_OptionGroup
 ENDWITH
 ```
 
-That is, set the properties as if the target display is scaled to 100%, and make it visible.
+That is, set the properties as if the target display is scaled to 100%, and make it visible: the DPI-aware manager will adjust the position and dimension of the added control.
