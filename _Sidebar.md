@@ -1,4 +1,5 @@
-- [Home](https://github.com/atlopes/DPIAwareManager/wiki)
-- [Manage applications](https://github.com/atlopes/DPIAwareManager/wiki/Manage-an-application)
+- [Home](wiki)
+- [Manage applications](wiki/Manage-an-application)
 - [Add objects](https://github.com/atlopes/DPIAwareManager/wiki/Manage-added-objects)
 - [Optimize graphics](https://github.com/atlopes/DPIAwareManager/wiki/Optimize-graphics-for-higher-DPI-monitors)
+- [Unmanaged controls](https://github.com/atlopes/DPIAwareManager/wiki/Make-a-control-DPI-aware-unmanaged)
