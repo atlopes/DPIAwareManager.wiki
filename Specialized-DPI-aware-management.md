@@ -66,7 +66,7 @@ DPIAutoConstraint = <automatic constraints applied to the position or dimension>
 hMonitor = <the monitor handle on which the form is displayed>
 ```
 
-When the DPI conditions change, the scales and the monitor handle will reflect what has been altered. This gives the forms and the application, via its `_Screen`, to evaluate the conditions of the environment and act accordingly.
+When the DPI conditions change, the scales and the monitor handle will reflect what has been altered. This gives the forms and the application, via its `_Screen`, an opportunity to evaluate the conditions of the environment and act accordingly.
 
 ### Example
 
