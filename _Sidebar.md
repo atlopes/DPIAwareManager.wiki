@@ -3,3 +3,4 @@
 - [Add objects](Manage-added-objects)
 - [Optimize graphics](Optimize-graphics-for-higher-DPI-monitors)
 - [Unmanaged controls](Make-a-control-DPI-aware-unmanaged)
+- [Specialized management](Specialized-DPI-aware-management)
