@@ -4,7 +4,7 @@ In the same way that a VFP application tells Windows that it will handle the ren
 
 Usually, the need for unmanaged controls comes either to respect some graphic object's aspect and integrity or because the control is already being subject to any management.
 
-For instance, the dimension of a `ChartCanvas` image control of a `FoxChart` container is controlled by its parent. If the DPI-aware manager steps in, it will collide with the intervention of the canvas controller, and, as a result, it will mislead the image over its size.
+For instance, the dimension of a `ChartCanvas` image control of a `FoxChart` container is controlled by its parent. If the DPI-aware manager steps in, its action will collide with the intervention of the canvas controller, and, as a result, it will mislead the image over its size.
 
 When a FoxChart object in a form is moved from a High DPI scale to a lower or regular scale, it will think that it will have a smaller canvas:
 
@@ -16,7 +16,7 @@ When a FoxChart object in a form is moved from a High DPI scale to a lower or re
 
 ![FoxChart back @ 100%](https://i.ibb.co/q7D8Jtc/foxchart-back-to-100.png)
 
-The canvas will redraw correctly when its size is managed only by its parent. To be sure of that, in its `Init()` method the canvas moves out of the action range of the DPI-aware manager:
+As part of resizing procedures, the canvas will redraw correctly when its size is managed only by its parent. To make sure that the manager does not interfere, in the `Init()` method of the canvas image the following code will protect it from the intervention of the DPI-aware manager:
 
 ```foxpro
 This.AddProperty("DPIAware", .F.)
