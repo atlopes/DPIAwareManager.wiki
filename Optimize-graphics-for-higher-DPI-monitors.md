@@ -10,7 +10,6 @@ For instance, if there is an image targeted at the regular 96 DPI, 100% scale, a
 
 ```foxpro
 Picture = "regular.png"
-Picture100 = "regular.png"
 Picture150 = "high-quality.png"
 ```
 
