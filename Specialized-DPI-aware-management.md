@@ -12,7 +12,7 @@ When `DPIAwareSelfControl = 1`, the manager calls a method of the object named `
 
 When `DPIAwareSelfControl = 2`, the manager calls a method of the form containing the object named `DPIAwareControlsManager()`, passing the values of the current and future values of the DPI scale, and a reference to the object. For instance, the equivalent of `m.frm.DPIAwareControlsManager(100, 150, m.obj)`. The method must be defined in the form, and as it happens with VFP forms this does not require an explicit subclassing.
 
-When `DPIAwareSelfControl = 3`, the manager calls a method of a specialized `_Screen` object named `DPIAwareScrenManager.DPIAwareControlsManager()`, passing the values of the current and future values of the DPI scale, and a reference to the object. For instance, the equivalent of `_Screen.DPIAwareScrenManager.DPIAwareControlsManager(100, 150, m.obj)`. The `DPIAwareScrenManager` object is an instantiation of the `DPIAwareScreenManager` class, which is defined in the same program file of the DPI-aware manager.
+When `DPIAwareSelfControl = 3`, the manager calls a method of a specialized `_Screen` object named `DPIAwareScreenManager.DPIAwareControlsManager()`, passing the values of the current and future values of the DPI scale, and a reference to the object. For instance, the equivalent of `_Screen.DPIAwareScreenManager.DPIAwareControlsManager(100, 150, m.obj)`. The `DPIAwareScreenManager` object is an instantiation of the `DPIAwareScreenManager` class, which is defined in the same program file of the DPI-aware manager.
 
 In any case, when the methods return `.T.` the manager continues to process the object and its contained objects if it is a container.
 
