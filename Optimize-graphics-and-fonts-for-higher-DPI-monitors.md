@@ -1,4 +1,4 @@
-## Optimize graphics for higher DPI monitors
+## Graphics optimization
 
 Bitmap images do not scale up smoothly. As the size of the image grows, the quality will degrade.
 
@@ -24,3 +24,25 @@ Picture150 = "high-quality.png"
 ```
 
 For `_Screen` and top-level forms, use icons with greater sizes: not only the 16 and 32 pixels that regular VFP applications expect but also 48 and 64 pixels sizes for displaying in High-DPI monitors and scales.
+
+## Fonts optimization
+
+Scaling up the font size may eventually result in a less comfortable viewing experience. In large displays, the rendered glyphs may become too thin to read as they lose contrast with the background.
+
+For the controls that host a `FontName` property, the DPIAwareManager class provides a mechanism to automatically switch to a different font when the scale of the display changes.
+
+To enable the feature, the application must call the `ManageFont` method for every font and style that will be optimized for larger scales.
+
+For example,
+
+```foxpro
+WITH dpim AS DPIAwareManager
+   .ManageFont("Segoe UI,N", 150, "Segoe UI Semibold")
+   .ManageFont("Segoe UI,B", 150, "Segoe UI Black")
+   .ManageFont("Segoe UI", 150, "Segoe UI Semibold")
+ENDWITH
+```
+
+sets `Segoe UI Semibold` as an alternative to `Segoe UI` when the display scales to at least 150%. In the case of bold font, the alternative is set to `Segoe UI Black`.
+
+Alternative styles of a font can be `N = Normal`, `B = Bold`, `I = Italic`, and `BI = Bold and Italic`. Unstyled alternatives - like the third call of the example - are used when an application did not set a more specific style. In the example, that would be the case for `Segoe UI` in italic. 
